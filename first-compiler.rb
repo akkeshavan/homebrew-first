@@ -22,10 +22,10 @@ class FirstCompiler < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/akkeshavan/first/releases/download/v0.6.1/first-compiler-0.6.1-Darwin-arm64.tar.gz"
-      sha256 "88ca585b850ced4f0039032d3a9988d7cf7367a8b11e7e008b3fa911aeb488e3"
+      sha256 "cbbe8c683a870d0a586283f53c6ea47fd94890ccbd4248bbe3866b1c30d1d4e4"
     else
       url "https://github.com/akkeshavan/first/releases/download/v0.6.1/first-compiler-0.6.1-Darwin-arm64.tar.gz"
-      sha256 "88ca585b850ced4f0039032d3a9988d7cf7367a8b11e7e008b3fa911aeb488e3"
+      sha256 "cbbe8c683a870d0a586283f53c6ea47fd94890ccbd4248bbe3866b1c30d1d4e4"
     end
   end
 
