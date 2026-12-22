@@ -16,16 +16,16 @@
 class FirstCompiler < Formula
   desc "First programming language compiler — functional, proven, native"
   homepage "https://github.com/akkeshavan/first"
-  version "0.6.1"
+  version "0.7.0"
 
   # Pre-built binaries — no C++ toolchain required.
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/akkeshavan/first/releases/download/v0.6.1/first-compiler-0.6.1-Darwin-arm64.tar.gz"
-      sha256 "cbbe8c683a870d0a586283f53c6ea47fd94890ccbd4248bbe3866b1c30d1d4e4"
+      url "https://github.com/akkeshavan/first/releases/download/v0.7.0/first-compiler-0.7.0-Darwin-arm64.tar.gz"
+      sha256 "46ec2d69e4944141572bcc2aeeccc551b4c14c3f9488a86e8aa0ef1ac21cceb3"
     else
-      url "https://github.com/akkeshavan/first/releases/download/v0.6.1/first-compiler-0.6.1-Darwin-arm64.tar.gz"
-      sha256 "cbbe8c683a870d0a586283f53c6ea47fd94890ccbd4248bbe3866b1c30d1d4e4"
+      url "https://github.com/akkeshavan/first/releases/download/v0.7.0/first-compiler-0.7.0-Darwin-arm64.tar.gz"
+      sha256 "46ec2d69e4944141572bcc2aeeccc551b4c14c3f9488a86e8aa0ef1ac21cceb3"
     end
   end
 
